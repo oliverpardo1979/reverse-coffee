@@ -1,4 +1,4 @@
-% HTML SHA-256: 82e1ad2844c0fddb33111b92daf302f5854ba73960d29a02065bba2d9aef54f6
+% HTML SHA-256: 6276e5067659aa608f187db142c5a3849381f61e24c1c1380881338194ffa006
 
 \documentclass[11pt,letterpaper]{article}
 \usepackage{iftex}
@@ -78,7 +78,13 @@ Para Colombia se eligió el balance primario como objetivo. Si \(\mathrm{Rec}\) 
 d^{\mathrm{meta}}_{t} = (1 -  \rho _{D}) \bar{d} + \rho _{D} d_{t- 1} -  \rho _{\mathrm{PIB}} x_{t} -  \rho _{B} \tilde{b}_{t- 1} -  \rho _{\mathrm{oil}} \tilde{p}_{t- 1}.
 \end{gather*}
 
-Los déficits se expresan como fracción del PIB del trimestre. \(\bar{d}\) es el déficit de referencia y \(d_{t- 1}\) el déficit efectivo heredado. Las tres brechas son desviaciones relativas del PIB corriente, de la razón deuda pública total/PIB y del precio del petróleo en pesos respecto de sus referencias. En la aplicación colombiana se ajusta primero la inversión pública programada, hasta un piso de cero. Si persiste un faltante, la tarifa efectiva del IVA puede subir ese mismo trimestre, sin tope. Una vez financiada la inversión programada, el excedente sobre la meta permite reducir el IVA. Si la deuda bruta del trimestre anterior iguala o supera la referencia fiscal, la rebaja se calcula sobre la distancia a la tarifa de referencia. Si la deuda es inferior, el piso para calcular la rebaja es cero. En ambos casos se cierra hasta una cuarta parte de esa distancia por trimestre. La pérdida de recaudo, calculada sobre las ventas del trimestre, se limita al excedente disponible. La ecuación 48 publicada iguala el déficit realizado al objetivo. En esta aplicación el objetivo actúa como techo del déficit primario. Si queda excedente después de la rebaja permitida, el balance realizado supera la meta.
+Los déficits se expresan como fracción del PIB del trimestre. \(\bar{d}\) es el déficit de referencia y \(d_{t- 1}\) el déficit efectivo heredado. Las tres brechas son desviaciones relativas del PIB corriente, de la razón deuda pública total/PIB y del precio del petróleo en pesos respecto de sus referencias. La ecuación 48 iguala el déficit realizado con su objetivo. Para la aplicación al balance primario exigimos en cada trimestre
+
+\begin{gather*}
+(\mathrm{Rec}_{t} -  G_{t}) / \mathrm{PIB}_{t} = - d^{\mathrm{meta}}_{t}.
+\end{gather*}
+
+Con los precios y las ventas de equilibrio, calculamos cuál sería el balance si se ejecutara toda la inversión programada al IVA heredado. Si ese balance queda por debajo de la meta, se recorta la inversión por el monto faltante hasta agotar el programa. Solo entonces se sube la tarifa efectiva de IVA para cubrir la parte pendiente. Si el balance supera la meta, se ejecuta el programa y se reduce la tarifa en lo necesario. Si aun con IVA cero sobran recursos, se amplía la inversión por ese remanente. Esta última situación queda fuera de las trayectorias verificadas. Los ejercicios previos con un techo al déficit y una rebaja gradual del IVA se conservan como antecedentes.
 
 La deuda pública se valora en pesos como \(B^{T}_{t}\) = \(B^{d}_{t}\) + \(S_{t}B^{g,f}_{t}\), donde \(S_{t}\) es la tasa de cambio en pesos por unidad de moneda extranjera. El costo del financiamiento externo incorpora la tasa internacional y una prima de riesgo. Para esta aplicación se adopta la ecuación 53 principal. La prima responde a la deuda pública interna y a la posición deudora externa neta del Gobierno y del sector privado, ambas en relación con el PIB y respecto de sus referencias.
 
@@ -197,10 +203,27 @@ Estimamos en 19,32 billones de pesos la producción petrolera bruta de 2026-T4 a
 
 \section{Resultados}
 
-Con el salario medido por hora y la regla fiscal base encontramos nueve equilibrios locales en quince intentos numéricos. Todos resuelven las 41 condiciones de cada trimestre y convergen a una continuación estacionaria que satisface las pruebas de factibilidad, optimalidad local y transversalidad. Para escoger una trayectoria de trabajo comparamos la inflación a doce meses con la mediana de la encuesta de Fedesarrollo y la bvc publicada en noviembre de 2026. La senda más cercana a esa mediana también da las menores discrepancias frente al pronóstico de diciembre de 2027 del Banco de la República y al promedio anual del FMI.
+Con la ecuación 48 vinculante y los 28 estados estimados de 2026-T4, encontramos siete equilibrios locales que convergen. Seguimos el criterio de seleccionar la trayectoria cuya inflación a doce meses se acerca más a la encuesta de Fedesarrollo y la bvc de noviembre de 2026. La senda seleccionada da 7,73 \% frente a una mediana de 5,43 \%. El balance primario pasa de \(- \)4,66 \% del PIB trimestral al cierre de 2026 a \(- \)4,34 \% en 2027-T1. En la corrida anterior, con el déficit sujeto a un techo, la meta de T1 era \(- \)4,20 \% y el balance realizado llegó a \(- \)0,03 \%. Al volver a resolver el equilibrio, el PIB nominal de T1 pasa de 87,73 \% a 86,47 \% de su referencia. Ese cambio explica la revisión de la meta en 0,15 puntos del PIB.
 
 \par\medskip\noindent\begin{minipage}{\linewidth}\small
-\textbf{Inflación en 2027 por horizonte, en porcentaje}\par\smallskip
+\textbf{Balance e inversión como porcentaje del PIB trimestral y tarifa efectiva de IVA en porcentaje}\par\smallskip
+\begin{tabularx}{\linewidth}{@{}X >{\raggedleft\arraybackslash}p{.17\linewidth} >{\raggedleft\arraybackslash}p{.17\linewidth} >{\raggedleft\arraybackslash}p{.17\linewidth} >{\raggedleft\arraybackslash}p{.17\linewidth}@{}}\toprule
+\textbf{Trimestre} & \textbf{Meta primaria} & \textbf{Balance primario} & \textbf{Inversión ejecutada} & \textbf{IVA efectivo} \\
+\midrule
+2027-T1 & \(- \)4,34 & \(- \)4,34 & 2,32 & 0,90 \\
+2027-T2 & \(- \)2,67 & \(- \)2,67 & 0,94 & 0,90 \\
+2027-T3 & \(- \)2,17 & \(- \)2,17 & 0,00 & 0,96 \\
+2027-T4 & \(- \)0,75 & \(- \)0,75 & 0,00 & 2,12 \\
+\bottomrule\end{tabularx}\end{minipage}\par\medskip
+
+La inversión programada equivale a 2,316 \% del PIB en los cuatro trimestres. A precios y cantidades de equilibrio, el programa completo y la tarifa heredada darían en T1 un superávit primario de 1,46 \% del PIB. Se ejecuta toda la inversión y el IVA efectivo baja de 5,71 \% a 0,90 \%. En T2 faltan 1,37 puntos del PIB, que se cubren recortando esa misma cantidad de inversión. En T3 faltan 2,38 puntos. Agotar la inversión cubre 2,32 puntos y el IVA cubre el resto. El balance primario anual es \(- \)2,41 \% del PIB de 2027. En las siete trayectorias se verifican las 41 condiciones, el recaudo sobre las ventas de equilibrio y la igualdad fiscal hasta la continuación estacionaria. En la referencia la deuda bruta converge a 57,48 \% de cuatro veces el PIB trimestral. El nivel de precios cae 2,57 \% en T1 y sube 8,36 \% en T4 frente al trimestre inmediatamente anterior. Estas oscilaciones limitan el uso de la senda como pronóstico.
+
+{\small\noindent \href{https://repositorio.banrep.gov.co/bitstreams/55a2ff84-61be-4a3e-ad3d-7421b7dff87c/download\#page=18}{COFFEE, ecuación 48} \(\cdot\) \href{https://github.com/oliverpardo1979/coffee/blob/main/outputs/coffee_original_2026t4/meta_exacta/trayectoria.csv}{Trayectoria trimestral} \(\cdot\) \href{https://github.com/oliverpardo1979/coffee/blob/main/outputs/coffee_original_2026t4/meta_exacta/verificacion.json}{Verificación de los siete equilibrios}\par}
+
+En el ejercicio anterior con el mismo salario medido por hora y un techo al déficit encontramos nueve equilibrios locales en quince intentos numéricos. Todos resuelven las 41 condiciones de esa especificación y convergen a una continuación estacionaria que satisface las pruebas de factibilidad, optimalidad local y transversalidad. Para escoger una trayectoria de trabajo comparamos la inflación a doce meses con la mediana de la encuesta de Fedesarrollo y la bvc publicada en noviembre de 2026. La senda más cercana a esa mediana también daba las menores discrepancias frente al pronóstico de diciembre de 2027 del Banco de la República y al promedio anual del FMI.
+
+\par\medskip\noindent\begin{minipage}{\linewidth}\small
+\textbf{Inflación en 2027 con el techo histórico al déficit, en porcentaje}\par\smallskip
 \begin{tabularx}{\linewidth}{@{}X >{\raggedleft\arraybackslash}p{.17\linewidth} >{\raggedleft\arraybackslash}p{.17\linewidth} >{\raggedleft\arraybackslash}p{.17\linewidth}@{}}\toprule
 \textbf{Período y fuente} & \textbf{Pronóstico} & \textbf{Referencia COFFEE} & \textbf{Senda más uniforme} \\
 \midrule
@@ -216,7 +239,7 @@ Las filas mensuales comparan el IPC con el mismo mes de 2026. Para llevar el ín
 
 {\small\noindent \href{https://repository.fedesarrollo.org.co/server/api/core/bitstreams/03492cf3-f211-4f20-b1f5-3851ac2963ba/content\#page=3}{Encuesta de Opinión Financiera, noviembre de 2026} \(\cdot\) \href{https://www.banrep.gov.co/es/publicaciones-investigaciones/informe-politica-monetaria/octubre-2026}{Banco de la República, informe de octubre} \(\cdot\) \href{https://www.imf.org/-/media/files/publications/weo/2026/october/english/text.pdf\#page=57}{FMI, cuadro 1.1.3 del anexo} \(\cdot\) \href{https://github.com/oliverpardo1979/coffee/blob/main/outputs/coffee_original_2026t4/salario_por_hora/contraste.csv}{Comparación de los nueve equilibrios}\par}
 
-Con la regla base, la economía parte de un balance primario desestacionalizado de \(- \)4,66 \% del PIB en 2026-T4. La referencia de la ecuación 48 para 2027 es \(- \)2,70 \%. Proviene de trasladar al déficit anual de 3,90 \% proyectado por el CARF una reducción de 1,20 puntos en el margen de escape. Esa traducción al balance contable es un supuesto de la aplicación. El suplemento discrecional a la meta es cero en todo el horizonte. El balance heredado, la actividad y la deuda determinan el mínimo que exige la regla cada trimestre. Los ingresos y gastos del GNC determinan el saldo realizado.
+En la primera estimación con techo al déficit, la economía parte de un balance primario desestacionalizado de \(- \)4,66 \% del PIB en 2026-T4. La referencia de la ecuación 48 para 2027 es \(- \)2,70 \%. Proviene de trasladar al déficit anual de 3,90 \% proyectado por el CARF una reducción de 1,20 puntos en el margen de escape. Esa traducción al balance contable es un supuesto de la aplicación. El suplemento discrecional a la meta es cero en todo el horizonte. El balance heredado, la actividad y la deuda determinan el mínimo que exige la regla cada trimestre. Los ingresos y gastos del GNC determinan el saldo realizado.
 
 \par\medskip\noindent\begin{minipage}{\linewidth}\small
 \textbf{Balance primario del GNC con la medición salarial anterior, como porcentaje del PIB del período}\par\smallskip
@@ -313,7 +336,7 @@ En una sensibilidad se cambia únicamente la escala del salario inicial pagado p
 
 \section{Conclusiones}
 
-La medición del costo laboral por hora reduce la inflación de cierre de 2027 en la trayectoria que mejor se acerca a la encuesta de analistas. La inflación todavía excede la mediana de esa encuesta en 1,24 puntos y la contracción inicial del PIB deflactado por IPC sigue siendo considerable. El contraste permite escoger una referencia empírica para la aplicación y deja abierta la cuestión de la unicidad del equilibrio. El tamaño del ajuste depende del período al cual se vincula el salario del modelo.
+La igualdad fiscal da un ajuste inicial del balance primario de 0,31 puntos del PIB trimestral en la trayectoria seleccionada. El Gobierno ejecuta toda la inversión programada en T1, recorta una parte en T2 y la agota en T3. Solo a partir de ese trimestre aumenta el IVA. La magnitud de la rebaja del IVA en T1 y la volatilidad de los precios muestran la importancia de especificar cómo se distribuye el margen fiscal cuando el balance excede la meta con los instrumentos heredados.
 
 Desde un déficit primario de 4,66 \% del PIB trimestral al cierre de 2026, aplicar el suplemento completo a la meta lleva al Gobierno a un superávit de 1,12 \% en el primer trimestre de 2027. Con el ajuste gradual el Gobierno ejecuta toda la inversión prevista para T1 y alcanza el superávit en T2 en los dos equilibrios encontrados. En T4 los tres balances están cerca de 4 \% del PIB trimestral. El superávit acumulado de 2027 sí difiere entre calendarios. Es de 3,33 \% del PIB anual con el ajuste inmediato y de 1,21 \% o 1,35 \% con el gradual. La contracción inicial del PIB y la sensibilidad de la inflación a la trayectoria de expectativas limitan el uso de estas cifras como proyección para Colombia.
 
