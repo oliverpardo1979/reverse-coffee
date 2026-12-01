@@ -1,4 +1,4 @@
-% HTML SHA-256: a72772ed9d0b46765a6e3839e4115c99de8d20c6e7dbf6ac737089c2bd80cae1
+% HTML SHA-256: cdd7161677d40da53eb77b3e86fe835ceea4dc45ebe562d2eb6ff2b192a1e90b
 
 \documentclass[11pt,letterpaper]{article}
 \usepackage{iftex}
@@ -201,7 +201,11 @@ Las tres pruebas anteriores parten de condiciones estacionarias. El sistema resu
 
 Con los 28 estados estimados de 2026-T4 y el programa fiscal descrito, el método de Newton y su continuación desde el estacionario no alcanzaron una raíz para el cierre central. En una sensibilidad cambiamos únicamente la escala del salario pagado por las firmas. La estimación central de ese salario supera en 49,7 \% la remuneración del hogar. Imponer el margen estacionario de 25 \% reduce el salario inicial de 1,6970 a 1,4169 y conserva su variación trimestral. En esta sensibilidad se resuelven las ecuaciones a 128 y 256 trimestres. La diferencia máxima en los primeros doce es 0,00458 en las coordenadas del algoritmo, por encima de la tolerancia de 0,00001. Queda abierta la existencia de una trayectoria de equilibrio para el cierre central.
 
-{\small\noindent \href{https://github.com/oliverpardo1979/coffee/blob/main/outputs/coffee_original_2026t4/diagnostico_programa_fiscal_2027.json}{Verificación de la corrida colombiana}\par}
+El presupuesto trimestral determina el financiamiento público. La regla aplicada conserva el IVA cuando el Gobierno ejecuta toda la inversión programada y supera la meta de balance. Con una tarifa inicial de 5,71 \% y ajustes únicamente al alza, el IVA de 5,31 \% del estacionario de referencia es inalcanzable. Para cuantificar la diferencia, fijamos la deuda en 57,5 \% del PIB anual y despejamos la inversión pública necesaria, con las restantes políticas en sus referencias y las bases tributarias endógenas. A la tarifa estacionaria se recupera una inversión de 2,80 \% del PIB. A la tarifa heredada se requiere 3,22 \%, por encima del máximo programado de 2,80 \%. En ambos casos el superávit primario que estabiliza la deuda es 0,28 \% del PIB trimestral.
+
+En la sensibilidad salarial a 256 trimestres, repetir la última asignación genera un superávit primario de 0,71 \% del PIB. Mantener la deuda constante en unidades de tendencia requiere 0,18 \%. La diferencia, 0,53 puntos, financiaría una amortización adicional. La dificultad fiscal identificada concierne a la continuación de largo plazo. En el intento directo a 128 trimestres con el cierre central, las mayores discrepancias escaladas ya aparecen en el primer trimestre, en el déficit primario realizado y la fijación del precio doméstico.
+
+{\small\noindent \href{https://github.com/oliverpardo1979/coffee/blob/main/outputs/coffee_original_2026t4/diagnostico_programa_fiscal_2027.json}{Verificación de la corrida colombiana} \(\cdot\) \href{https://github.com/oliverpardo1979/coffee/blob/main/outputs/coffee_original_2026t4/programa_fiscal_2027.md\#cierre-fiscal}{Prueba de compatibilidad del ancla de deuda}\par}
 
 {\small\noindent \href{https://github.com/oliverpardo1979/coffee/blob/main/outputs/coffee_original_2026t4/verificacion_balance_primario.json}{Insumos y resultados de las pruebas} \(\cdot\) \href{https://github.com/oliverpardo1979/coffee/blob/main/outputs/coffee_original_2026t4/README.md\#soluci\%C3\%B3n-y-verificaci\%C3\%B3n-del-recaudo}{Reproducción y unidades}\par}
 
@@ -209,6 +213,6 @@ Con los 28 estados estimados de 2026-T4 y el programa fiscal descrito, el métod
 
 \section{Conclusiones}
 
-El cierre proyectado concentra una parte importante del déficit anual en el cuarto trimestre. Al descontar la estacionalidad, el balance primario heredado se estima en \(- \)4,66 \% del PIB trimestral. La solución del sistema es sensible a la medición del salario que pagan las firmas y al tratamiento del horizonte terminal. Establecer la trayectoria conjunta de actividad, inversión pública e IVA requiere resolver esas dos dificultades.
+El cierre proyectado concentra una parte importante del déficit anual en el cuarto trimestre. Al descontar la estacionalidad, el balance primario heredado se estima en \(- \)4,66 \% del PIB trimestral. La asimetría de los instrumentos fiscales impide recuperar simultáneamente el IVA y la inversión del estacionario de referencia desde el IVA heredado. Sigue por establecerse si la política adoptada admite una trayectoria de equilibrio desde los 28 estados del cierre central.
 
 \end{document}
