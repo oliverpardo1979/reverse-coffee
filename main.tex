@@ -1,4 +1,4 @@
-% HTML SHA-256: f15e7f9aaeaacf1b2eca1229b34ccab68d8ae8a231bf3c29621429d090cc5802
+% HTML SHA-256: 82e1ad2844c0fddb33111b92daf302f5854ba73960d29a02065bba2d9aef54f6
 
 \documentclass[11pt,letterpaper]{article}
 \usepackage{iftex}
@@ -179,7 +179,11 @@ Vinculamos el precio de la inversión de la calibración al promedio de 2017–2
 
 En unidades de COFFEE, el PIB de 2026-T1 a T4 es 1,03766, 1,04556, 1,03058 y 1,02376. El IPC medio estimado de T4 supera en 3,63 \% una referencia que crece al 3 \% desde 2025-T4. Normalizamos el cambio real bilateral con Estados Unidos al promedio de 2017–2019. Con la TRM de cierre proyectada y los IPC de ambos países, el índice es 0,94115. La valoración al PIB trimestral desestacionalizado reproduce los saldos en pesos de los tres bonos. La deuda pública bruta equivale a 2,44275 veces el PIB trimestral y a 61,99 \% del PIB anual.
 
-Estimamos el trabajo efectivo con la tasa de ocupación y las horas por ocupado. El salario doméstico pagado por las firmas se ancla en la remuneración de asalariados de las cuentas nacionales de T2 y se actualiza con el ingreso horario nacional observado hasta septiembre. El paso histórico de T3 a T4 da una inflación salarial de 0,96 \% en el trimestre. Mantener constante el salario real por hora da 1,12 \%. Extrapolar la masa salarial del primer semestre da 4,60 \%. Para los insumos importados mantenemos el volumen de T3 y lo valoramos a precios FOB. Con los índices de consumo e inversión ya calibrados, las variaciones trimestrales de los precios domésticos e importados se estiman en 1,48 \% y \(- \)0,93 \%.
+Estimamos el trabajo efectivo con la tasa de ocupación y las horas por ocupado. Para medir el salario que pagan las firmas, dividimos la remuneración total de asalariados de las cuentas nacionales por las horas efectivamente trabajadas por asalariados en la GEIH. El numerador incluye las contribuciones del empleador. En 2026-T2, último trimestre disponible en las cuentas nacionales, el costo fue de 24.592 pesos corrientes por hora. Para T3 y T4 suponemos que su variación real desestacionalizada sigue la del ingreso por hora del asalariado. Observamos este último hasta septiembre y usamos el cambio estacional histórico para estimar T4. El costo de T4 se estima en 15.564 pesos de diciembre de 2018 por hora, después del ajuste estacional.
+
+Vinculamos el costo por hora de 2017–2019 con el salario de referencia de COFFEE y descontamos el crecimiento tendencial de 2,6 \% anual. El salario que heredan las firmas en 2027 es 1,3766 en unidades del modelo. La medición previa, basada en la participación de la nómina en el PIB y las horas de todos los ocupados, daba 1,6970. Usar solo 2019 da 1,3839. ILOSTAT marca una ruptura de serie en enero de 2022. Con una referencia íntegramente posterior a esa ruptura, 2022–2025, se obtiene 1,5802. El cambio de período recoge tanto las diferencias de medición como la evolución económica. Para los insumos importados mantenemos el volumen de T3 y lo valoramos a precios FOB. Las variaciones trimestrales de los precios domésticos e importados se estiman en 1,48 \% y \(- \)0,93 \%.
+
+{\small\noindent \href{https://www.dane.gov.co/files/operaciones/CNTSI/anex-CNTSI-Serie-IItrim2026.xlsx}{DANE, remuneración de asalariados} \(\cdot\) \href{https://www.dane.gov.co/files/operaciones/GEIH/met-GEIH.pdf}{DANE, metodología de la GEIH} \(\cdot\) \href{https://github.com/oliverpardo1979/coffee/blob/main/outputs/coffee_original_2026t4/fuentes_20261130/referencias_salario_inflacion.json}{Series de empleo y horas de ILOSTAT}\par}
 
 Para las rentas petroleras de la ecuación 42 se valora la producción fiscalizada nacional al precio de venta de crudo de Ecopetrol y al tipo de cambio de cada mes. El valor estimado de la producción fue de 16,82, 21,39 y 17,63 billones de pesos corrientes en T1, T2 y T3 de 2026, respectivamente. Estos montos determinan la base sobre la que se distribuyen las rentas en los mismos trimestres de 2027.
 
@@ -193,10 +197,29 @@ Estimamos en 19,32 billones de pesos la producción petrolera bruta de 2026-T4 a
 
 \section{Resultados}
 
+Con el salario medido por hora y la regla fiscal base encontramos nueve equilibrios locales en quince intentos numéricos. Todos resuelven las 41 condiciones de cada trimestre y convergen a una continuación estacionaria que satisface las pruebas de factibilidad, optimalidad local y transversalidad. Para escoger una trayectoria de trabajo comparamos la inflación a doce meses con la mediana de la encuesta de Fedesarrollo y la bvc publicada en noviembre de 2026. La senda más cercana a esa mediana también da las menores discrepancias frente al pronóstico de diciembre de 2027 del Banco de la República y al promedio anual del FMI.
+
+\par\medskip\noindent\begin{minipage}{\linewidth}\small
+\textbf{Inflación en 2027 por horizonte, en porcentaje}\par\smallskip
+\begin{tabularx}{\linewidth}{@{}X >{\raggedleft\arraybackslash}p{.17\linewidth} >{\raggedleft\arraybackslash}p{.17\linewidth} >{\raggedleft\arraybackslash}p{.17\linewidth}@{}}\toprule
+\textbf{Período y fuente} & \textbf{Pronóstico} & \textbf{Referencia COFFEE} & \textbf{Senda más uniforme} \\
+\midrule
+Marzo, Banco de la República & 7,00 & 4,16 & 6,10 \\
+Junio, Banco de la República & 6,40 & 3,30 & 5,75 \\
+Septiembre, Banco de la República & 5,80 & 4,91 & 6,86 \\
+Noviembre, Fedesarrollo–bvc & 5,43 & 6,67 & 7,93 \\
+Diciembre, Banco de la República & 4,80 & 6,49 & 7,76 \\
+Promedio anual, FMI & 5,70 & 4,91 & 6,81 \\
+\bottomrule\end{tabularx}\end{minipage}\par\medskip
+
+Las filas mensuales comparan el IPC con el mismo mes de 2026. Para llevar el índice trimestral de COFFEE a cada mes usamos la mediana histórica del cociente entre el índice del mes y el promedio de su trimestre. El promedio anual se calcula directamente sobre los cuatro índices trimestrales. La senda más uniforme, definida por el menor rango de inflación trimestral en 2027, se acerca más al pronóstico del Banco en el primer semestre. La senda de referencia arroja 0,05 \%, 1,26 \%, 2,60 \% y 2,68 \% de inflación frente al trimestre anterior. En 2027-T1 el PIB deflactado por IPC cae 11,01 \% y el balance primario pasa de \(- \)4,66 \% a \(- \)0,03 \% del PIB trimestral. La deuda bruta converge a 52,19 \% de cuatro veces el PIB trimestral. Con la referencia salarial de 2019, la inflación de noviembre en esta senda es 6,87 \%. Con la referencia posterior a la ruptura sube a 12,21 \%.
+
+{\small\noindent \href{https://repository.fedesarrollo.org.co/server/api/core/bitstreams/03492cf3-f211-4f20-b1f5-3851ac2963ba/content\#page=3}{Encuesta de Opinión Financiera, noviembre de 2026} \(\cdot\) \href{https://www.banrep.gov.co/es/publicaciones-investigaciones/informe-politica-monetaria/octubre-2026}{Banco de la República, informe de octubre} \(\cdot\) \href{https://www.imf.org/-/media/files/publications/weo/2026/october/english/text.pdf\#page=57}{FMI, cuadro 1.1.3 del anexo} \(\cdot\) \href{https://github.com/oliverpardo1979/coffee/blob/main/outputs/coffee_original_2026t4/salario_por_hora/contraste.csv}{Comparación de los nueve equilibrios}\par}
+
 Con la regla base, la economía parte de un balance primario desestacionalizado de \(- \)4,66 \% del PIB en 2026-T4. La referencia de la ecuación 48 para 2027 es \(- \)2,70 \%. Proviene de trasladar al déficit anual de 3,90 \% proyectado por el CARF una reducción de 1,20 puntos en el margen de escape. Esa traducción al balance contable es un supuesto de la aplicación. El suplemento discrecional a la meta es cero en todo el horizonte. El balance heredado, la actividad y la deuda determinan el mínimo que exige la regla cada trimestre. Los ingresos y gastos del GNC determinan el saldo realizado.
 
 \par\medskip\noindent\begin{minipage}{\linewidth}\small
-\textbf{Balance primario del GNC con la regla base, como porcentaje del PIB del período}\par\smallskip
+\textbf{Balance primario del GNC con la medición salarial anterior, como porcentaje del PIB del período}\par\smallskip
 \begin{tabularx}{\linewidth}{@{}X X r@{}}\toprule
 \textbf{Balance primario} & \textbf{Equilibrio A} & \textbf{Equilibrio B} \\
 \midrule
@@ -207,7 +230,7 @@ Con la regla base, la economía parte de un balance primario desestacionalizado 
 Año 2027, realizado & \(- \)0,75 & \(- \)0,67 \\
 \bottomrule\end{tabularx}\end{minipage}\par\medskip
 
-Encontramos dos equilibrios locales con los mismos 28 estados iniciales y los mismos parámetros. En el primero, el ajuste mínimo en 2027-T1 es de 0,90 puntos del PIB trimestral respecto del cierre. En el segundo es de 1,36 puntos. El balance efectivo mejora en 3,25 y 3,43 puntos, respectivamente. El Gobierno ejecuta toda la inversión programada en T1, de 2,32 \% del PIB, y reduce el IVA efectivo de 5,71 \% a 5,57 \%, la rebaja máxima que permite la regla en ese trimestre. El saldo heredado de 2026-T4 se estimó con datos fiscales. En T1 los ingresos y gastos provienen de las cuentas del modelo. La mejora entre los dos saldos incluye ese paso de la medición al equilibrio.
+Con la medición salarial anterior encontramos dos equilibrios locales con los mismos 28 estados iniciales y los mismos parámetros. En el primero, el ajuste mínimo en 2027-T1 es de 0,90 puntos del PIB trimestral respecto del cierre. En el segundo es de 1,36 puntos. El balance efectivo mejora en 3,25 y 3,43 puntos, respectivamente. El Gobierno ejecuta toda la inversión programada en T1, de 2,32 \% del PIB, y reduce el IVA efectivo de 5,71 \% a 5,57 \%, la rebaja máxima que permite la regla en ese trimestre. El saldo heredado de 2026-T4 se estimó con datos fiscales. En T1 los ingresos y gastos provienen de las cuentas del modelo. La mejora entre los dos saldos incluye ese paso de la medición al equilibrio.
 
 Al prolongar ambos equilibrios de 1.536 a 2.048 trimestres, la diferencia máxima en el tramo común es inferior a 2 \(\times \) 10\(^{- 11}\) en unidades escaladas. Se verifican las 41 condiciones trimestrales, las cuentas del IVA, los presupuestos, la optimalidad local y la transversalidad. La deuda bruta converge a 44,25 \% de cuatro veces el PIB trimestral en A y a 42,31 \% en B. Los superávits primarios estacionarios son 0,2152 \% y 0,2058 \% del PIB trimestral, respectivamente. En las dos soluciones el saldo primario realizado permanece en déficit durante los cuatro trimestres de 2027.
 
@@ -290,7 +313,7 @@ En una sensibilidad se cambia únicamente la escala del salario inicial pagado p
 
 \section{Conclusiones}
 
-La regla fiscal base admite una reducción del déficit primario desde 2027-T1 y un saldo todavía deficitario al cierre de ese año. En los dos equilibrios calculados, la mejora mínima exigida en T1 es de 0,90 o 1,36 puntos del PIB trimestral. Los experimentos de política añaden una decisión del Gobierno de elevar esa exigencia.
+La medición del costo laboral por hora reduce la inflación de cierre de 2027 en la trayectoria que mejor se acerca a la encuesta de analistas. La inflación todavía excede la mediana de esa encuesta en 1,24 puntos y la contracción inicial del PIB deflactado por IPC sigue siendo considerable. El contraste permite escoger una referencia empírica para la aplicación y deja abierta la cuestión de la unicidad del equilibrio. El tamaño del ajuste depende del período al cual se vincula el salario del modelo.
 
 Desde un déficit primario de 4,66 \% del PIB trimestral al cierre de 2026, aplicar el suplemento completo a la meta lleva al Gobierno a un superávit de 1,12 \% en el primer trimestre de 2027. Con el ajuste gradual el Gobierno ejecuta toda la inversión prevista para T1 y alcanza el superávit en T2 en los dos equilibrios encontrados. En T4 los tres balances están cerca de 4 \% del PIB trimestral. El superávit acumulado de 2027 sí difiere entre calendarios. Es de 3,33 \% del PIB anual con el ajuste inmediato y de 1,21 \% o 1,35 \% con el gradual. La contracción inicial del PIB y la sensibilidad de la inflación a la trayectoria de expectativas limitan el uso de estas cifras como proyección para Colombia.
 
