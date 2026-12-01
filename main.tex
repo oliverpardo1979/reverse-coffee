@@ -1,4 +1,4 @@
-% HTML SHA-256: a91cf709b4980ba794d6100dbaa6a502d266353ae9dea838a0fae2d83f43187f
+% HTML SHA-256: 83160481fc8ca250e5f61066c48639b2c34122c0b356a2576e00dc5f12062ff8
 
 \documentclass[11pt,letterpaper]{article}
 \usepackage{iftex}
@@ -78,7 +78,7 @@ Para Colombia se eligió el balance primario como objetivo. Si \(\mathrm{Rec}\) 
 d^{\mathrm{meta}}_{t} = (1 -  \rho _{D}) \bar{d} + \rho _{D} d_{t- 1} -  \rho _{\mathrm{PIB}} x_{t} -  \rho _{B} \tilde{b}_{t- 1} -  \rho _{\mathrm{oil}} \tilde{p}_{t- 1}.
 \end{gather*}
 
-Los déficits se expresan como fracción del PIB del trimestre. \(\bar{d}\) es el déficit de referencia y \(d_{t- 1}\) el déficit efectivo heredado. Las tres brechas son desviaciones relativas del PIB corriente, de la razón deuda pública total/PIB y del precio del petróleo en pesos respecto de sus referencias. En la aplicación colombiana se ajusta primero la inversión pública programada, hasta un piso de cero. Si persiste un faltante, la tarifa efectiva del IVA puede subir ese mismo trimestre, sin tope. Una vez cubierta la inversión programada, el excedente sobre la meta permite reducir la tarifa hacia su referencia. Por trimestre se cierra hasta una cuarta parte de la distancia restante. La pérdida de recaudo, calculada sobre las ventas del trimestre, se limita al excedente disponible. La ecuación 48 publicada iguala el déficit realizado al objetivo. En esta aplicación el objetivo actúa como techo del déficit primario. Si queda excedente después de la rebaja permitida, el balance realizado supera la meta.
+Los déficits se expresan como fracción del PIB del trimestre. \(\bar{d}\) es el déficit de referencia y \(d_{t- 1}\) el déficit efectivo heredado. Las tres brechas son desviaciones relativas del PIB corriente, de la razón deuda pública total/PIB y del precio del petróleo en pesos respecto de sus referencias. En la aplicación colombiana se ajusta primero la inversión pública programada, hasta un piso de cero. Si persiste un faltante, la tarifa efectiva del IVA puede subir ese mismo trimestre, sin tope. Una vez financiada la inversión programada, el excedente sobre la meta permite reducir el IVA. Si la deuda bruta del trimestre anterior iguala o supera la referencia fiscal, la rebaja se calcula sobre la distancia a la tarifa de referencia. Si la deuda es inferior, el piso para calcular la rebaja es cero. En ambos casos se cierra hasta una cuarta parte de esa distancia por trimestre. La pérdida de recaudo, calculada sobre las ventas del trimestre, se limita al excedente disponible. La ecuación 48 publicada iguala el déficit realizado al objetivo. En esta aplicación el objetivo actúa como techo del déficit primario. Si queda excedente después de la rebaja permitida, el balance realizado supera la meta.
 
 La deuda pública se valora en pesos como \(B^{T}_{t}\) = \(B^{d}_{t}\) + \(S_{t}B^{g,f}_{t}\), donde \(S_{t}\) es la tasa de cambio en pesos por unidad de moneda extranjera. El costo del financiamiento externo incorpora la tasa internacional y una prima de riesgo. Para esta aplicación se adopta la ecuación 53 principal. La prima responde a la deuda pública interna y a la posición deudora externa neta del Gobierno y del sector privado, ambas en relación con el PIB y respecto de sus referencias.
 
@@ -193,6 +193,28 @@ Estimamos en 19,32 billones de pesos la producción petrolera bruta de 2026-T4 a
 
 \section{Resultados}
 
+Desde los 28 estados estimados de 2026-T4 obtenemos un equilibrio de previsión perfecta con pago íntegro. El ejercicio eleva durante 2027 la meta de balance primario en cinco puntos del PIB trimestral dados el déficit rezagado y las brechas de la regla, y retira ese suplemento en cuatro pasos durante 2028. La inversión programada es 2,316 \% del PIB en 2027 y alcanza 2,60 \% en 2028-T4. Con la rebaja del IVA condicionada a la deuda, la deuda bruta converge a 50,58 \% de cuatro veces el PIB trimestral. En ese punto el superávit primario de 0,2461 \% coincide con el necesario para estabilizar las deudas interna y externa.
+
+\par\medskip\noindent\begin{minipage}{\linewidth}\small
+\textbf{Trayectoria de equilibrio desde 2027, en porcentajes}\par\smallskip
+\begin{tabularx}{\linewidth}{@{}X >{\raggedleft\arraybackslash}p{.17\linewidth} >{\raggedleft\arraybackslash}p{.17\linewidth} >{\raggedleft\arraybackslash}p{.17\linewidth} >{\raggedleft\arraybackslash}p{.17\linewidth}@{}}\toprule
+\textbf{Variable} & \textbf{2027-T1} & \textbf{2027-T4} & \textbf{2030-T4} & \textbf{Largo plazo} \\
+\midrule
+Crecimiento trimestral del PIB & \(- \)11,61 & 1,25 & 0,77 & 0,64 \\
+Consumo privado & 74,75 & 71,87 & 69,75 & 70,38 \\
+Inversión pública & 0,00 & 0,24 & 2,60 & 2,55 \\
+IVA efectivo & 5,84 & 8,39 & 5,63 & 5,06 \\
+Balance primario & +1,12 & +4,19 & +0,46 & +0,25 \\
+Balance total & \(- \)5,99 & +0,22 & \(- \)3,03 & \(- \)2,77 \\
+Deuda bruta & 70,57 & 63,91 & 57,06 & 50,58 \\
+\bottomrule\end{tabularx}\end{minipage}\par\medskip
+
+El consumo, la inversión y los balances se expresan como porcentaje del PIB trimestral. El denominador de la deuda es cuatro veces el PIB corriente del trimestre. La tarifa efectiva del IVA se aplica a las ventas antes de IVA. En 2027-T1 el PIB deflactado por el IPC cae 11,61 \% frente a 2026-T4 y la tasa de cambio real se deprecia 12,96 \%. La magnitud de la contracción inicial requiere contraste empírico.
+
+El algoritmo resuelve las 41 ecuaciones de cada trimestre y prolonga el horizonte. Al pasar de 1.536 a 2.048 trimestres la diferencia máxima en todo el tramo común es inferior a 2 \(\times \) 10\(^{- 11}\) en las coordenadas escaladas. Resolvemos por separado el sistema estacionario con el IVA y el nivel relativo del IPC seleccionados por la trayectoria. Al enlazarla con ese punto fijo, el mayor residuo es inferior a 3 \(\times \) 10\(^{- 13}\). Las posiciones patrimoniales en unidades de tendencia son acotadas y su valor descontado converge a cero.
+
+{\small\noindent \href{https://github.com/oliverpardo1979/coffee/blob/main/outputs/coffee_original_2026t4/equilibrio_largo_plazo_2027.json}{Comprobación de equilibrio} \(\cdot\) \href{https://github.com/oliverpardo1979/coffee/blob/main/outputs/coffee_original_2026t4/trayectoria_equilibrio_2027.csv}{Series trimestrales} \(\cdot\) \href{https://github.com/oliverpardo1979/coffee/blob/main/outputs/coffee_original_2026t4/equilibrio_2027.png}{Gráficas}\par}
+
 Al restar la ejecución a septiembre del balance primario anual proyectado se obtiene un saldo de \(- \)43,26 billones de pesos para octubre–diciembre de 2026. Con un PIB nominal estimado de 523,64 billones en esos mismos tres meses, el balance primario es \(- \)8,26 \% del PIB trimestral y el total, \(- \)11,67 \%. Son estimaciones de cierre que conservan la estacionalidad de la ejecución.
 
 El algoritmo incorpora la meta de balance primario en las decisiones simultáneas de hogares, empresas y autoridades. El balance realizado y la tarifa vigente se trasladan al trimestre siguiente. Las tres pruebas iniciales de integración se hicieron con una regla que permitía subir el IVA y conservarlo cuando había excedente.
@@ -209,7 +231,7 @@ La posibilidad de reducir el IVA permite que la deuda, la inversión pública y 
 
 Si la inversión pública de largo plazo pasa de 2,80 \% a 2,60 \% del PIB trimestral, la tarifa efectiva de IVA que estabiliza la misma deuda baja de 5,31 \% a 5,13 \%. Ambos estados estacionarios arrojan un superávit primario de 0,28 \% del PIB. En el segundo, el acervo de capital público productivo es 7,43 \% menor y el consumo privado es 0,10 \% menor. Desde el cierre estimado de 2026-T4, el algoritmo a 64 trimestres no converge con ninguna de las dos referencias de IVA cuando la inversión programada llega a 2,60 \% en 2028-T4.
 
-Conservamos los 28 estados iniciales y elevamos durante 2027 la meta de balance primario en cinco puntos del PIB trimestral, dadas las mismas brechas y el mismo déficit rezagado. Retiramos el suplemento en cuatro pasos durante 2028. Con inversión programada de 2,316 \% del PIB en 2027, la regla lleva la ejecución a cero en T1, T2 y T3 y a 0,24 \% del PIB en T4. El IVA efectivo pasa de 5,71 \% al cierre de 2026 a 5,84 \%, 7,83 \%, 8,39 \% y 8,39 \% en los cuatro trimestres de 2027. Los primeros doce trimestres cambian en menos de 10\(^{- 9}\) unidades escaladas al pasar de 768 a 1.024 trimestres. Al repetir la última asignación, el superávit primario asciende a 0,280 \% del PIB trimestral y estabilizar la deuda alcanzada requiere 0,167 \%. La inversión ya llega al programa de 2,60 \% y el IVA a su referencia de 5,13 \%.
+En el ejercicio anterior con piso de rebaja fijo, conservamos los 28 estados iniciales y elevamos durante 2027 la meta de balance primario en cinco puntos del PIB trimestral, dadas las mismas brechas y el mismo déficit rezagado. Retiramos el suplemento en cuatro pasos durante 2028. Con inversión programada de 2,316 \% del PIB en 2027, la regla lleva la ejecución a cero en T1, T2 y T3 y a 0,24 \% del PIB en T4. El IVA efectivo pasa de 5,71 \% al cierre de 2026 a 5,84 \%, 7,83 \%, 8,39 \% y 8,39 \% en los cuatro trimestres de 2027. Los primeros doce trimestres cambian en menos de 10\(^{- 9}\) unidades escaladas al pasar de 768 a 1.024 trimestres. Al repetir la última asignación, el superávit primario asciende a 0,280 \% del PIB trimestral y estabilizar la deuda alcanzada requiere 0,167 \%. La inversión ya llega al programa de 2,60 \% y el IVA a su referencia de 5,13 \%.
 
 En una sensibilidad se cambia únicamente la escala del salario inicial pagado por las firmas, de 1,6970 a 1,4169. Se conserva su variación trimestral y se usa el margen estacionario de 25 \% sobre la remuneración del hogar. Con este supuesto, en 2027 se ejecuta toda la inversión programada y el IVA efectivo es 5,6111 \%, 5,5369 \%, 5,4813 \% y 5,4395 \% de T1 a T4. El recaudo calculado con las ventas antes de IVA coincide con el que se reconstruye a partir de las compras y los precios del modelo. A 256 trimestres, el valor absoluto del desajuste presupuestario al repetir la última asignación pasa de 0,529 a 0,039 puntos del PIB con la nueva regla. Al extender el horizonte de 512 a 1.024 trimestres, las diferencias en los primeros doce son inferiores al umbral de 0,00001. El residuo al prolongar la última asignación aún es 0,00146, frente a la tolerancia de 0,000001.
 
@@ -221,6 +243,6 @@ En una sensibilidad se cambia únicamente la escala del salario inicial pagado p
 
 \section{Conclusiones}
 
-El balance primario desestacionalizado heredado se estima en \(- \)4,66 \% del PIB de 2026-T4. Con el programa fiscal de referencia y los 28 valores iniciales se obtienen asignaciones factibles para 2027-T1 y T2 que satisfacen las condiciones trimestrales bajo una hipótesis terminal explícita. El balance de T1 es sensible a esa hipótesis. En el ejercicio de mayor ajuste, los instrumentos fiscales de 2027 son estables al ampliar el horizonte, aunque la deuda todavía cae al final de la simulación. Sigue abierta la existencia de una continuación de largo plazo compatible con las expectativas, las decisiones privadas y la solvencia pública.
+Colombia inicia el ejercicio con un balance primario desestacionalizado de \(- \)4,66 \% del PIB trimestral. Bajo el ajuste fiscal simulado, el Gobierno suspende la inversión pública durante tres trimestres, la reanuda en 2027-T4 y eleva el IVA efectivo desde 5,71 \% hasta 8,39 \%. Cuando la deuda cae por debajo de su referencia y el programa de inversión está financiado, el Gobierno puede devolver el excedente mediante el IVA. En el equilibrio de largo plazo el IVA efectivo es 5,06 \%, la inversión pública es 2,55 \% del PIB y la deuda bruta se estabiliza en 50,58 \%. La contracción inicial del PIB limita la interpretación de la trayectoria como proyección para Colombia.
 
 \end{document}
