@@ -1,4 +1,4 @@
-% HTML SHA-256: 0273bc801bf32d8adcf752d69035d8996688fcb1e6c61ae717022cead2ddaf64
+% HTML SHA-256: 0be02e20330b156f8a38dbe2b6cc882a670d3f6f8df154534bab08afe6ab745a
 
 \documentclass[11pt,letterpaper]{article}
 \usepackage{iftex}
@@ -138,6 +138,10 @@ Las condiciones de largo plazo excluyen financiar indefinidamente los pagos con 
 
 \section{Calibración}
 
+COFFEE representa al Gobierno con una sola autoridad fiscal. El artículo original calibra el consumo y la inversión públicos con las cuentas nacionales del DANE y contrasta los agregados fiscales con datos de Hacienda. En esta aplicación, la deuda de apertura, el balance primario y la regla fiscal corresponden al Gobierno Nacional Central. El inventario de capital público comprende al gobierno general, incluidos los territorios. El Sistema General de Participaciones (SGP) ilustra la diferencia de cobertura. El GNC registra el giro al territorio como gasto. Al consolidar ambos gobiernos se elimina ese giro y se registra el uso final de los recursos. La transferencia que aparece en la restricción de los hogares en COFFEE cubre únicamente a los hogares con restricciones de crédito.
+
+{\small\noindent \href{https://repositorio.banrep.gov.co/bitstreams/55a2ff84-61be-4a3e-ad3d-7421b7dff87c/download\#page=17}{COFFEE, ecuaciones 37–45 y cuadros 1–2} \(\cdot\) \href{https://github.com/oliverpardo1979/coffee/blob/main/outputs/coffee_original_2026t4/capital_productivo.md}{Cobertura del capital público}\par}
+
 El cierre combina la proyección anual del Comité Autónomo de la Regla Fiscal (CARF) en ausencia de la ley de rescate con la ejecución fiscal conocida al 30 de noviembre. El escenario del CARF ya incorpora un recorte adicional de gasto antes del cierre de 2026.
 
 \par\medskip\noindent\begin{minipage}{\linewidth}\small
@@ -246,11 +250,34 @@ Desde la apertura de 2027-T1 encontramos siete equilibrios locales que convergen
 2029-T3 & 2,27 & 2,60 & 0,87 & 6,53 \\
 \bottomrule\end{tabularx}\end{minipage}\par\medskip
 
-En 2027-T1 el GNC recauda 17,88 \% del PIB. La meta de balance primario de \(- \)3,43 \% permite un gasto de 21,31 \%. Las compras para consumo público absorben 14,79 \% del PIB y la transferencia directa vale cero en la calibración. Quedan 6,52 \% del PIB para inversión, 4,20 puntos por encima del programa. El recaudo de IVA es 6,30 \% del PIB al aplicar la tarifa de 5,71 \% a las ventas gravadas de equilibrio. La magnitud de la inversión inicial depende de mantener esas compras, la transferencia y el gravamen fijo a los hogares en sus valores de calibración. Falta contrastar esas partidas con la ejecución del GNC.
+En el equilibrio de 2027-T1 el recaudo equivale a 17,88 \% del PIB. La meta de balance primario de \(- \)3,43 \% permite un gasto de 21,31 \%. Las compras para consumo público absorben 14,79 \% del PIB y la transferencia directa vale cero en la calibración. Quedan 6,52 \% del PIB para inversión, 4,20 puntos por encima del programa. El recaudo de IVA es 6,30 \% del PIB al aplicar la tarifa de 5,71 \% a las ventas gravadas de equilibrio. La magnitud de la inversión inicial depende de mantener esas compras, la transferencia y el gravamen fijo a los hogares en sus valores de calibración. Falta contrastar esas partidas con la ejecución del GNC.
 
 En la trayectoria de referencia, la inversión llega a cero en 2029-T1. El IVA sube a 5,82 \% y, un trimestre después, a 6,53 \%. La inversión vuelve a ser positiva en 2029-T3. En las siete soluciones el primer aumento de la tarifa ocurre entre 2028-T3 y 2029-T1. La referencia da un balance primario anual de \(- \)2,65 \% del PIB en 2027. A largo plazo el superávit primario de 0,24 \% del PIB del trimestre estabiliza la deuda bruta en 49,98 \% de cuatro veces el PIB trimestral. Se verifican las 41 condiciones, los presupuestos, la correspondencia entre ventas y usos en el recaudo de IVA y la continuación estacionaria. Al pasar de 1.536 a 2.048 trimestres, la mayor diferencia en el horizonte común es inferior a 2 \(\times \) 10\(^{- 11}\) en coordenadas escaladas de la referencia.
 
 {\small\noindent \href{https://repositorio.banrep.gov.co/bitstreams/55a2ff84-61be-4a3e-ad3d-7421b7dff87c/download\#page=18}{COFFEE, ecuación 48} \(\cdot\) \href{https://github.com/oliverpardo1979/coffee/blob/main/outputs/coffee_original_2026t4/inversion_residual/trayectoria.csv}{Trayectoria trimestral} \(\cdot\) \href{https://github.com/oliverpardo1979/coffee/blob/main/outputs/coffee_original_2026t4/inversion_residual/verificacion.json}{Verificación y selección} \(\cdot\) \href{https://github.com/oliverpardo1979/coffee/blob/main/outputs/coffee_original_2026t4/inversion_residual/conciliacion_t1.json}{Cuentas de 2027-T1}\par}
+
+Para 2027, el Ministerio de Hacienda publicó un escenario del GNC sin la ley de rescate. Conserva las obligaciones de gasto y las medidas de austeridad incluidas en la actualización de agosto. En COFFEE, el Gobierno cumple cada trimestre la meta de balance primario. La diferencia entre las dos sendas refleja también las condiciones macroeconómicas y la cobertura de algunas partidas.
+
+\par\medskip\noindent\begin{minipage}{\linewidth}\small
+\textbf{Cuentas fiscales de 2027. Porcentaje del PIB anual de cada escenario}\par\smallskip
+\begin{tabularx}{\linewidth}{@{}X >{\raggedleft\arraybackslash}p{.17\linewidth} >{\raggedleft\arraybackslash}p{.17\linewidth} >{\raggedleft\arraybackslash}p{.17\linewidth}@{}}\toprule
+\textbf{Concepto} & \textbf{COFFEE} & \textbf{MinHacienda} & \textbf{Diferencia (pp)} \\
+\midrule
+Ingresos & 17,61 & 15,48 & 2,13 \\
+Gasto primario & 20,26 & 19,98 & 0,28 \\
+Intereses & 7,09 & 4,93 & 2,16 \\
+Gasto total & 27,35 & 24,91 & 2,44 \\
+Balance primario & \(- \)2,65 & \(- \)4,50 & 1,86 \\
+Balance total & \(- \)9,74 & \(- \)9,43 & \(- \)0,30 \\
+\bottomrule\end{tabularx}\end{minipage}\par\medskip
+
+Sumamos los flujos nominales de los cuatro trimestres. El PIB anual a precios de mercado alcanza 1.959,05 billones de pesos en COFFEE y 2.124,43 billones en el Plan Financiero. Para comparar con Hacienda, añadimos al PIB del modelo el impuesto selectivo al consumo. La mayor recaudación de COFFEE (2,13 puntos del PIB) explica la mayor parte de la diferencia en el balance primario. Los intereses son 2,16 puntos más altos y llevan el balance total a \(- \)9,74 \% del PIB, frente a \(- \)9,43 \% en el Plan Financiero.
+
+El IVA suma 121,24 billones en COFFEE y 112,83 billones en Hacienda. Los impuestos sobre ingresos laborales, firmas, capital y dividendos suman 126,96 billones en el modelo. Hacienda proyecta 138,54 billones por renta y complementarios. El gravamen de suma fija aporta 58,70 billones en COFFEE. La calibración original agrupa en ese instrumento recaudos tributarios y no tributarios que el modelo deja sin desagregar.
+
+Del gasto primario del modelo, 290,57 billones corresponden a compras para consumo público, 106,24 billones a inversión y cero a transferencias directas a hogares restringidos. En el Plan Financiero del GNC, el funcionamiento asciende a 376,45 billones y la inversión a 48,00 billones. El PGN permite conocer la composición presupuestal de las transferencias. De los 297,57 billones programados, 96,12 corresponden al SGP, aproximadamente 96,0 a pensiones y 49,9 al aseguramiento en salud. Equiparar esos giros con la transferencia directa del modelo duplicaría algunos recursos al sumar el gasto final de sus destinatarios.
+
+{\small\noindent \href{https://www.pte.gov.co/documents/d/pte/2-anexo-al-mensaje\#page=205}{MinHacienda, balance del GNC} \(\cdot\) \href{https://www.pte.gov.co/documents/d/pte/2-anexo-al-mensaje\#page=50}{Impuestos de la Nación} \(\cdot\) \href{https://www.pte.gov.co/documents/d/pte/2-anexo-al-mensaje\#page=218}{Gasto homologado al GNC} \(\cdot\) \href{https://www.pte.gov.co/documents/d/pte/2-anexo-al-mensaje\#page=61}{Transferencias del PGN} \(\cdot\) \href{https://www.camara.gov.co/wp-content/uploads/2026/11/proyectos-ley/publicaciones/proyecto-36548/P.L.477-2026C-Rescate-Economico.pdf\#page=12}{Escenario sin ley de rescate} \(\cdot\) \href{https://github.com/oliverpardo1979/coffee/blob/main/outputs/coffee_original_2026t4/inversion_residual/comparacion_mhcp_2027.json}{Cuentas por trimestre y por año}\par}
 
 En el ejercicio anterior, con los mismos estados iniciales, el Gobierno podía reducir el IVA al completar la inversión programada. En la referencia de ese ejercicio, la inversión de T1 era 2,32 \% del PIB, el IVA bajaba a 0,90 \% y el balance igualaba su meta de \(- \)4,34 \% del PIB. Al conservar el IVA heredado y permitir que la inversión aumente, el PIB nominal de T1 pasa de 86,47 \% a 94,15 \% de su referencia. Esa diferencia en la brecha contemporánea de actividad eleva la meta de balance en 0,91 puntos del PIB.
 
