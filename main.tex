@@ -1,4 +1,4 @@
-% HTML SHA-256: 6276e5067659aa608f187db142c5a3849381f61e24c1c1380881338194ffa006
+% HTML SHA-256: 00df6fd3b56922485a485d89ba77700624eaccb5cacfcd200d1758d696c2e36c
 
 \documentclass[11pt,letterpaper]{article}
 \usepackage{iftex}
@@ -37,6 +37,19 @@ La comparación importa para el financiamiento del Gobierno. En FISCO, la prima 
 \textbf{Definición de equilibrio.} Dados el estado inicial, los parámetros, las reglas de política y la ley de los choques, un equilibrio de COFFEE es una colección de asignaciones, precios y posiciones financieras para cada trimestre y cada historia de choques. A esos precios, los hogares eligen planes de consumo, trabajo y ahorro que maximizan su utilidad esperada dentro de sus posibilidades. Las firmas y las agencias laborales maximizan el valor descontado de sus beneficios, dada la demanda que enfrentan. El Gobierno y el banco central siguen sus reglas. Los planes individuales son compatibles en los mercados, los presupuestos y las leyes de acumulación se cumplen, y las expectativas de los agentes coinciden con la distribución futura que genera el propio modelo. Esta es una formulación secuencial de las condiciones de la sección 2 y el apéndice 6.1 del artículo.
 
 Para la trayectoria base se usa previsión perfecta. Desde 2027-T1 los agentes conocen el programa fiscal y la senda externa. Todo valor que anticipan para el trimestre siguiente debe coincidir con el valor que se determina en ese trimestre. Con incertidumbre futura, las condiciones de Euler y de precios del COFFEE estocástico requieren tomar la esperanza bajo la distribución de los choques.
+
+Al abrir 2027-T1, \(s_{1}\) reúne los saldos y rezagos heredados. Sean \(x_{t}\) las variables contemporáneas y \(z_{t}\) los datos externos y de política. Dados \(s_{1}\), los parámetros \(\theta \) y la senda de \(z_{t}\), la trayectoria satisface las condiciones de equilibrio \(F\), la transición \(H\) y las condiciones de solvencia y transversalidad.
+
+\begin{gather*}
+F(s_{t}, x_{t}, x_{t+1}, z_{t}, \theta ) = 0, \\
+ s_{t+1} = H(s_{t}, x_{t}, z_{t}, \theta ).
+\end{gather*}
+
+El estado inicial incluye capital privado y público, posiciones financieras por moneda y rendimientos contratados. Las ecuaciones requieren también el balance primario y el IVA heredados, los rezagos de actividad, precios y salarios, las rentas petroleras pendientes y el componente persistente de la prima externa. El capital público disponible en enero es el inventario de diciembre. La inversión de T1 determina el inventario de marzo (ecuación 38). La deuda externa heredada se valora en pesos al cambio de T1.
+
+La ecuación 48 combina el déficit primario de T4 con la brecha contemporánea de PIB nominal y las demás brechas para determinar la meta de T1. El modelo resuelve el PIB, el consumo, los precios, las tasas de interés y de cambio, la inversión ejecutada y las bases tributarias. El recaudo y el gasto de equilibrio deben arrojar el balance primario exigido por la regla.
+
+{\small\noindent \href{https://github.com/oliverpardo1979/coffee/blob/main/outputs/coffee_original_2026t4/meta_exacta/apertura_2027t1.json}{Estado de apertura, fechas de medición y programa fiscal} \(\cdot\) \href{https://repositorio.banrep.gov.co/server/api/core/bitstreams/55a2ff84-61be-4a3e-ad3d-7421b7dff87c/content\#page=17}{COFFEE, capital público y presupuesto del Gobierno}\par}
 
 La fracción \(f\) de hogares carece de acceso al crédito. Estos hogares, identificados por \(l\), eligen consumo y horas de trabajo sujetos a su ingreso del trimestre. Los demás, identificados por \(o\), pueden ahorrar en bonos internos y externos. Si \(m_{t,t+1}\) = \(\beta \Lambda ^{o}_{t+1}\)/\(\Lambda ^{o}_{t}\) es su factor nominal de descuento y \(R_{t}\) = 1 + \(i_{t}\), sus condiciones de Euler y el presupuesto del primer grupo son
 
@@ -139,6 +152,12 @@ La calibración colombiana usa crecimiento tendencial real de 2,6 \%, inflación
 
 Para medir el balance primario heredado estimamos el perfil estacional de 2017–2025, excluidos 2020 y 2021. Las diferencias trimestrales frente al balance anual se centran con las participaciones de cada trimestre en el PIB nominal de 2026. El cuarto trimestre concentra un deterioro estacional de 3,60 puntos del PIB trimestral. El balance primario estimado pasa de \(- \)8,26 \% a \(- \)4,66 \%, conservando el balance anual de \(- \)3,90 \%. La ecuación 48 recibe un déficit previo de 4,66 \%.
 
+El CARF proyecta para 2026 ingresos de 16,0 \% del PIB anual y gasto primario de 19,9 \%. Restamos la ejecución del GNC a septiembre de cada total anual y aplicamos el mismo ajuste estacional a los dos flujos. Estimamos ingresos de 15,85 \% y gasto primario de 20,51 \% del PIB de 2026-T4. El gasto incluye el préstamo neto conforme a la identidad del balance del Ministerio de Hacienda.
+
+Estas estimaciones permiten contrastar la composición fiscal al iniciar la simulación. Las compras de bienes para consumo público, la transferencia directa a los hogares sin acceso al crédito y el gravamen de monto fijo sobre los hogares ahorradores provienen de la calibración estacionaria. Allí la transferencia directa vale cero y el gravamen fijo contribuye a cerrar el presupuesto. La ejecución agregada del GNC permite estimar ingresos y gasto por separado. La distribución entre compras, transferencias a cada tipo de hogar y gravámenes exige información adicional.
+
+{\small\noindent \href{https://www.carf.gov.co/documents/d/guest/pronunciamiento-ley-de-rescate-economico\#page=4}{CARF, pronunciamiento 20, pp. 4–5} \(\cdot\) \href{https://github.com/oliverpardo1979/coffee/blob/main/outputs/coffee_original_2026t4/meta_exacta/conciliacion_t1.json}{Ejecución, PIB y reconstrucción trimestral}\par}
+
 El IVA del gobierno central se mide con la partida D211 del DANE. Para el segundo semestre se proyecta a partir del IVA interno y externo de la DIAN. El recaudo anual estimado de 125,35 billones de pesos representa el 6,29 \% del PIB. La base de la ecuación 43 se aproxima a partir del PIB, las importaciones y las exportaciones petroleras, descontando el impuesto selectivo al consumo y el propio IVA. El cociente entre el recaudo y las ventas antes de IVA da una tarifa equivalente de 5,71 \% para los cuatro trimestres de 2026 y de 5,72 \% para el cuarto trimestre desestacionalizado. La medición usa costos de ajuste nulos y mantiene en el último trimestre la participación de los flujos comerciales en el PIB observada hasta septiembre.
 
 Fijamos en 5,71 \% la tarifa efectiva heredada en 2027-T1. Mantenemos la base anual de ventas y descontamos únicamente los pagos extraordinarios cuya inclusión en el ingreso utilizado pueda conciliarse. La DIAN identificó 1,286 billones de pesos de IVA por regularización de obligaciones. Al corte se desconoce qué parte de ese monto recoge la estimación de D211, por lo que la deducción documentada es cero.
@@ -216,7 +235,11 @@ Con la ecuación 48 vinculante y los 28 estados estimados de 2026-T4, encontramo
 2027-T4 & \(- \)0,75 & \(- \)0,75 & 0,00 & 2,12 \\
 \bottomrule\end{tabularx}\end{minipage}\par\medskip
 
-La inversión programada equivale a 2,316 \% del PIB en los cuatro trimestres. A precios y cantidades de equilibrio, el programa completo y la tarifa heredada darían en T1 un superávit primario de 1,46 \% del PIB. Se ejecuta toda la inversión y el IVA efectivo baja de 5,71 \% a 0,90 \%. En T2 faltan 1,37 puntos del PIB, que se cubren recortando esa misma cantidad de inversión. En T3 faltan 2,38 puntos. Agotar la inversión cubre 2,32 puntos y el IVA cubre el resto. El balance primario anual es \(- \)2,41 \% del PIB de 2027. En las siete trayectorias se verifican las 41 condiciones, el recaudo sobre las ventas de equilibrio y la igualdad fiscal hasta la continuación estacionaria. En la referencia la deuda bruta converge a 57,48 \% de cuatro veces el PIB trimestral. El nivel de precios cae 2,57 \% en T1 y sube 8,36 \% en T4 frente al trimestre inmediatamente anterior. Estas oscilaciones limitan el uso de la senda como pronóstico.
+En 2027-T1 el modelo recauda 13,29 \% del PIB y gasta 17,63 \% antes de intereses. Ejecuta toda la inversión programada, 2,32 \% del PIB. El IVA efectivo de la solución es 0,90 \% y recauda 1,09 \% del PIB. Si aplicamos el 5,71 \% heredado a las ventas de esa misma solución, el renglón de IVA sube a 6,89 \% del PIB. Al mantener fijas todas las demás partidas obtenemos ingresos de 19,09 \% del PIB y un superávit aritmético de 1,46 \%. Calcular el balance de equilibrio a tarifa constante exigiría resolver de nuevo el consumo, los precios y las demás variables.
+
+Frente al cierre estimado de 2026-T4, esa cuenta a tarifa heredada incorpora 3,24 puntos del PIB más de ingresos y 2,88 puntos menos de gasto primario. La mejora exigida por la meta es de apenas 0,31 puntos. El modelo hereda el balance para la regla, pero toma las compras públicas, las transferencias y un gravamen fijo a los hogares de la calibración estacionaria. Ese gravamen representa 3,10 \% del PIB de T1 y la transferencia directa a los hogares con restricciones de liquidez vale cero. Falta conciliar esas partidas con la ejecución del GNC para interpretar la variación del IVA.
+
+La inversión programada equivale a 2,316 \% del PIB en los cuatro trimestres. En T2 la ejecución cae 1,37 puntos del PIB respecto al programa. En T3 se agota la inversión y empieza a subir el IVA. El balance primario anual es \(- \)2,41 \% del PIB de 2027. En las siete trayectorias se verifican las 41 condiciones, el recaudo sobre las ventas de equilibrio y la igualdad fiscal hasta la continuación estacionaria. En la referencia la deuda bruta converge a 57,48 \% de cuatro veces el PIB trimestral. El nivel de precios cae 2,57 \% en T1 y sube 8,36 \% en T4 frente al trimestre inmediatamente anterior. Estas oscilaciones limitan el uso de la senda como pronóstico.
 
 {\small\noindent \href{https://repositorio.banrep.gov.co/bitstreams/55a2ff84-61be-4a3e-ad3d-7421b7dff87c/download\#page=18}{COFFEE, ecuación 48} \(\cdot\) \href{https://github.com/oliverpardo1979/coffee/blob/main/outputs/coffee_original_2026t4/meta_exacta/trayectoria.csv}{Trayectoria trimestral} \(\cdot\) \href{https://github.com/oliverpardo1979/coffee/blob/main/outputs/coffee_original_2026t4/meta_exacta/verificacion.json}{Verificación de los siete equilibrios}\par}
 
@@ -336,7 +359,7 @@ En una sensibilidad se cambia únicamente la escala del salario inicial pagado p
 
 \section{Conclusiones}
 
-La igualdad fiscal da un ajuste inicial del balance primario de 0,31 puntos del PIB trimestral en la trayectoria seleccionada. El Gobierno ejecuta toda la inversión programada en T1, recorta una parte en T2 y la agota en T3. Solo a partir de ese trimestre aumenta el IVA. La magnitud de la rebaja del IVA en T1 y la volatilidad de los precios muestran la importancia de especificar cómo se distribuye el margen fiscal cuando el balance excede la meta con los instrumentos heredados.
+En 2027-T1 la regla exige mejorar el balance primario en 0,31 puntos del PIB trimestral. Interpretar la rebaja del IVA como espacio fiscal exige conciliar por separado los ingresos y gastos iniciales del GNC.
 
 Desde un déficit primario de 4,66 \% del PIB trimestral al cierre de 2026, aplicar el suplemento completo a la meta lleva al Gobierno a un superávit de 1,12 \% en el primer trimestre de 2027. Con el ajuste gradual el Gobierno ejecuta toda la inversión prevista para T1 y alcanza el superávit en T2 en los dos equilibrios encontrados. En T4 los tres balances están cerca de 4 \% del PIB trimestral. El superávit acumulado de 2027 sí difiere entre calendarios. Es de 3,33 \% del PIB anual con el ajuste inmediato y de 1,21 \% o 1,35 \% con el gradual. La contracción inicial del PIB y la sensibilidad de la inflación a la trayectoria de expectativas limitan el uso de estas cifras como proyección para Colombia.
 
