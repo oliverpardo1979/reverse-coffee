@@ -1,4 +1,4 @@
-% HTML SHA-256: 00df6fd3b56922485a485d89ba77700624eaccb5cacfcd200d1758d696c2e36c
+% HTML SHA-256: 0273bc801bf32d8adcf752d69035d8996688fcb1e6c61ae717022cead2ddaf64
 
 \documentclass[11pt,letterpaper]{article}
 \usepackage{iftex}
@@ -14,7 +14,7 @@
 
 \author{Oliver Pardo}
 
-\date{Documento de trabajo en preparación \\ 1 de diciembre de 2026}
+\date{Documento de trabajo en preparación \\ 2 de diciembre de 2026}
 
 \begin{document}
 
@@ -97,7 +97,13 @@ Los déficits se expresan como fracción del PIB del trimestre. \(\bar{d}\) es e
 (\mathrm{Rec}_{t} -  G_{t}) / \mathrm{PIB}_{t} = - d^{\mathrm{meta}}_{t}.
 \end{gather*}
 
-Con los precios y las ventas de equilibrio, calculamos cuál sería el balance si se ejecutara toda la inversión programada al IVA heredado. Si ese balance queda por debajo de la meta, se recorta la inversión por el monto faltante hasta agotar el programa. Solo entonces se sube la tarifa efectiva de IVA para cubrir la parte pendiente. Si el balance supera la meta, se ejecuta el programa y se reduce la tarifa en lo necesario. Si aun con IVA cero sobran recursos, se amplía la inversión por ese remanente. Esta última situación queda fuera de las trayectorias verificadas. Los ejercicios previos con un techo al déficit y una rebaja gradual del IVA se conservan como antecedentes.
+En la aplicación colombiana, el gasto primario compatible con la meta equivale a los ingresos menos el balance primario exigido, ambos expresados en pesos. Al IVA heredado, el monto disponible para inversión resulta de descontar de ese gasto las compras para consumo público y las transferencias. La inversión puede superar el monto programado y tiene un piso de cero. Sea \(i^{g}_{t}\) la inversión ejecutada como proporción del PIB y \(\tau _{t}\) la tarifa efectiva de IVA. La prioridad entre los instrumentos se expresa mediante la condición
+
+\begin{gather*}
+\mathrm{min}(i^{g}_{t}, \tau _{t} -  \tau _{t- 1}) = 0.
+\end{gather*}
+
+Mientras la inversión sea positiva, se conserva la tarifa heredada. Si con inversión cero persiste un faltante, la tarifa sube en el mismo trimestre hasta cubrirlo y pasa a ser la tarifa heredada del siguiente. En el punto en que el gasto de inversión se agota y el balance alcanza exactamente su meta, la tarifa permanece constante. El sistema determina conjuntamente el PIB que entra en la regla fiscal y las ventas antes de IVA sobre las que se recauda el impuesto.
 
 La deuda pública se valora en pesos como \(B^{T}_{t}\) = \(B^{d}_{t}\) + \(S_{t}B^{g,f}_{t}\), donde \(S_{t}\) es la tasa de cambio en pesos por unidad de moneda extranjera. El costo del financiamiento externo incorpora la tasa internacional y una prima de riesgo. Para esta aplicación se adopta la ecuación 53 principal. La prima responde a la deuda pública interna y a la posición deudora externa neta del Gobierno y del sector privado, ambas en relación con el PIB y respecto de sus referencias.
 
@@ -222,26 +228,33 @@ Estimamos en 19,32 billones de pesos la producción petrolera bruta de 2026-T4 a
 
 \section{Resultados}
 
-Con la ecuación 48 vinculante y los 28 estados estimados de 2026-T4, encontramos siete equilibrios locales que convergen. Seguimos el criterio de seleccionar la trayectoria cuya inflación a doce meses se acerca más a la encuesta de Fedesarrollo y la bvc de noviembre de 2026. La senda seleccionada da 7,73 \% frente a una mediana de 5,43 \%. El balance primario pasa de \(- \)4,66 \% del PIB trimestral al cierre de 2026 a \(- \)4,34 \% en 2027-T1. En la corrida anterior, con el déficit sujeto a un techo, la meta de T1 era \(- \)4,20 \% y el balance realizado llegó a \(- \)0,03 \%. Al volver a resolver el equilibrio, el PIB nominal de T1 pasa de 87,73 \% a 86,47 \% de su referencia. Ese cambio explica la revisión de la meta en 0,15 puntos del PIB.
+Desde la apertura de 2027-T1 encontramos siete equilibrios locales que convergen bajo la regla de inversión con piso en cero. En los siete, la inversión supera el programa en T1 y el IVA se mantiene en 5,71 \% durante 2027. Elegimos la trayectoria cuya inflación interanual de noviembre de 2027, 4,46 \%, se acerca más a la mediana de 5,43 \% de la encuesta de Fedesarrollo y la bvc de noviembre de 2026. Usamos el mismo criterio en el ejercicio anterior.
 
 \par\medskip\noindent\begin{minipage}{\linewidth}\small
-\textbf{Balance e inversión como porcentaje del PIB trimestral y tarifa efectiva de IVA en porcentaje}\par\smallskip
+\textbf{Balance primario e inversión en porcentaje del PIB del trimestre. Tarifa efectiva de IVA en porcentaje}\par\smallskip
 \begin{tabularx}{\linewidth}{@{}X >{\raggedleft\arraybackslash}p{.17\linewidth} >{\raggedleft\arraybackslash}p{.17\linewidth} >{\raggedleft\arraybackslash}p{.17\linewidth} >{\raggedleft\arraybackslash}p{.17\linewidth}@{}}\toprule
-\textbf{Trimestre} & \textbf{Meta primaria} & \textbf{Balance primario} & \textbf{Inversión ejecutada} & \textbf{IVA efectivo} \\
+\textbf{Trimestre} & \textbf{Balance primario} & \textbf{Inversión programada} & \textbf{Inversión ejecutada} & \textbf{Tarifa de IVA} \\
 \midrule
-2027-T1 & \(- \)4,34 & \(- \)4,34 & 2,32 & 0,90 \\
-2027-T2 & \(- \)2,67 & \(- \)2,67 & 0,94 & 0,90 \\
-2027-T3 & \(- \)2,17 & \(- \)2,17 & 0,00 & 0,96 \\
-2027-T4 & \(- \)0,75 & \(- \)0,75 & 0,00 & 2,12 \\
+2026-T4 & \(- \)4,66 & — & 2,32 & 5,71 \\
+2027-T1 & \(- \)3,43 & 2,32 & 6,52 & 5,71 \\
+2027-T2 & \(- \)2,67 & 2,32 & 5,76 & 5,71 \\
+2027-T3 & \(- \)2,44 & 2,32 & 4,95 & 5,71 \\
+2027-T4 & \(- \)2,08 & 2,32 & 4,53 & 5,71 \\
+2028-T4 & 1,20 & 2,60 & 0,26 & 5,71 \\
+2029-T1 & 1,74 & 2,60 & 0,00 & 5,82 \\
+2029-T2 & 3,06 & 2,60 & 0,00 & 6,53 \\
+2029-T3 & 2,27 & 2,60 & 0,87 & 6,53 \\
 \bottomrule\end{tabularx}\end{minipage}\par\medskip
 
-En 2027-T1 el modelo recauda 13,29 \% del PIB y gasta 17,63 \% antes de intereses. Ejecuta toda la inversión programada, 2,32 \% del PIB. El IVA efectivo de la solución es 0,90 \% y recauda 1,09 \% del PIB. Si aplicamos el 5,71 \% heredado a las ventas de esa misma solución, el renglón de IVA sube a 6,89 \% del PIB. Al mantener fijas todas las demás partidas obtenemos ingresos de 19,09 \% del PIB y un superávit aritmético de 1,46 \%. Calcular el balance de equilibrio a tarifa constante exigiría resolver de nuevo el consumo, los precios y las demás variables.
+En 2027-T1 el GNC recauda 17,88 \% del PIB. La meta de balance primario de \(- \)3,43 \% permite un gasto de 21,31 \%. Las compras para consumo público absorben 14,79 \% del PIB y la transferencia directa vale cero en la calibración. Quedan 6,52 \% del PIB para inversión, 4,20 puntos por encima del programa. El recaudo de IVA es 6,30 \% del PIB al aplicar la tarifa de 5,71 \% a las ventas gravadas de equilibrio. La magnitud de la inversión inicial depende de mantener esas compras, la transferencia y el gravamen fijo a los hogares en sus valores de calibración. Falta contrastar esas partidas con la ejecución del GNC.
 
-Frente al cierre estimado de 2026-T4, esa cuenta a tarifa heredada incorpora 3,24 puntos del PIB más de ingresos y 2,88 puntos menos de gasto primario. La mejora exigida por la meta es de apenas 0,31 puntos. El modelo hereda el balance para la regla, pero toma las compras públicas, las transferencias y un gravamen fijo a los hogares de la calibración estacionaria. Ese gravamen representa 3,10 \% del PIB de T1 y la transferencia directa a los hogares con restricciones de liquidez vale cero. Falta conciliar esas partidas con la ejecución del GNC para interpretar la variación del IVA.
+En la trayectoria de referencia, la inversión llega a cero en 2029-T1. El IVA sube a 5,82 \% y, un trimestre después, a 6,53 \%. La inversión vuelve a ser positiva en 2029-T3. En las siete soluciones el primer aumento de la tarifa ocurre entre 2028-T3 y 2029-T1. La referencia da un balance primario anual de \(- \)2,65 \% del PIB en 2027. A largo plazo el superávit primario de 0,24 \% del PIB del trimestre estabiliza la deuda bruta en 49,98 \% de cuatro veces el PIB trimestral. Se verifican las 41 condiciones, los presupuestos, la correspondencia entre ventas y usos en el recaudo de IVA y la continuación estacionaria. Al pasar de 1.536 a 2.048 trimestres, la mayor diferencia en el horizonte común es inferior a 2 \(\times \) 10\(^{- 11}\) en coordenadas escaladas de la referencia.
 
-La inversión programada equivale a 2,316 \% del PIB en los cuatro trimestres. En T2 la ejecución cae 1,37 puntos del PIB respecto al programa. En T3 se agota la inversión y empieza a subir el IVA. El balance primario anual es \(- \)2,41 \% del PIB de 2027. En las siete trayectorias se verifican las 41 condiciones, el recaudo sobre las ventas de equilibrio y la igualdad fiscal hasta la continuación estacionaria. En la referencia la deuda bruta converge a 57,48 \% de cuatro veces el PIB trimestral. El nivel de precios cae 2,57 \% en T1 y sube 8,36 \% en T4 frente al trimestre inmediatamente anterior. Estas oscilaciones limitan el uso de la senda como pronóstico.
+{\small\noindent \href{https://repositorio.banrep.gov.co/bitstreams/55a2ff84-61be-4a3e-ad3d-7421b7dff87c/download\#page=18}{COFFEE, ecuación 48} \(\cdot\) \href{https://github.com/oliverpardo1979/coffee/blob/main/outputs/coffee_original_2026t4/inversion_residual/trayectoria.csv}{Trayectoria trimestral} \(\cdot\) \href{https://github.com/oliverpardo1979/coffee/blob/main/outputs/coffee_original_2026t4/inversion_residual/verificacion.json}{Verificación y selección} \(\cdot\) \href{https://github.com/oliverpardo1979/coffee/blob/main/outputs/coffee_original_2026t4/inversion_residual/conciliacion_t1.json}{Cuentas de 2027-T1}\par}
 
-{\small\noindent \href{https://repositorio.banrep.gov.co/bitstreams/55a2ff84-61be-4a3e-ad3d-7421b7dff87c/download\#page=18}{COFFEE, ecuación 48} \(\cdot\) \href{https://github.com/oliverpardo1979/coffee/blob/main/outputs/coffee_original_2026t4/meta_exacta/trayectoria.csv}{Trayectoria trimestral} \(\cdot\) \href{https://github.com/oliverpardo1979/coffee/blob/main/outputs/coffee_original_2026t4/meta_exacta/verificacion.json}{Verificación de los siete equilibrios}\par}
+En el ejercicio anterior, con los mismos estados iniciales, el Gobierno podía reducir el IVA al completar la inversión programada. En la referencia de ese ejercicio, la inversión de T1 era 2,32 \% del PIB, el IVA bajaba a 0,90 \% y el balance igualaba su meta de \(- \)4,34 \% del PIB. Al conservar el IVA heredado y permitir que la inversión aumente, el PIB nominal de T1 pasa de 86,47 \% a 94,15 \% de su referencia. Esa diferencia en la brecha contemporánea de actividad eleva la meta de balance en 0,91 puntos del PIB.
+
+{\small\noindent \href{https://github.com/oliverpardo1979/coffee/blob/main/outputs/coffee_original_2026t4/meta_exacta/trayectoria.csv}{Trayectoria anterior con rebajas de IVA}\par}
 
 En el ejercicio anterior con el mismo salario medido por hora y un techo al déficit encontramos nueve equilibrios locales en quince intentos numéricos. Todos resuelven las 41 condiciones de esa especificación y convergen a una continuación estacionaria que satisface las pruebas de factibilidad, optimalidad local y transversalidad. Para escoger una trayectoria de trabajo comparamos la inflación a doce meses con la mediana de la encuesta de Fedesarrollo y la bvc publicada en noviembre de 2026. La senda más cercana a esa mediana también daba las menores discrepancias frente al pronóstico de diciembre de 2027 del Banco de la República y al promedio anual del FMI.
 
@@ -359,7 +372,7 @@ En una sensibilidad se cambia únicamente la escala del salario inicial pagado p
 
 \section{Conclusiones}
 
-En 2027-T1 la regla exige mejorar el balance primario en 0,31 puntos del PIB trimestral. Interpretar la rebaja del IVA como espacio fiscal exige conciliar por separado los ingresos y gastos iniciales del GNC.
+Con la inversión como primer instrumento, el balance primario mejora en 1,23 puntos del PIB entre el cierre estimado de 2026 y 2027-T1 en la trayectoria de referencia. El IVA heredado basta durante 2027 y 2028. El primer aumento se produce en 2029-T1. Su fecha depende del equilibrio seleccionado y la inversión inicial depende de la composición del presupuesto público.
 
 Desde un déficit primario de 4,66 \% del PIB trimestral al cierre de 2026, aplicar el suplemento completo a la meta lleva al Gobierno a un superávit de 1,12 \% en el primer trimestre de 2027. Con el ajuste gradual el Gobierno ejecuta toda la inversión prevista para T1 y alcanza el superávit en T2 en los dos equilibrios encontrados. En T4 los tres balances están cerca de 4 \% del PIB trimestral. El superávit acumulado de 2027 sí difiere entre calendarios. Es de 3,33 \% del PIB anual con el ajuste inmediato y de 1,21 \% o 1,35 \% con el gradual. La contracción inicial del PIB y la sensibilidad de la inflación a la trayectoria de expectativas limitan el uso de estas cifras como proyección para Colombia.
 
